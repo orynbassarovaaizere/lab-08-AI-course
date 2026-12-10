@@ -62,10 +62,10 @@ next to the checkpoint (or a check that the file did not change since it was rea
 
 ## 4. AI-use declaration
 
-I used Claude (Anthropic) in a chat for this lab. It explained the assignment to me in Russian and
-wrote most of the code: `shoplearn/training.py`, `checkpoint.py` and `cli.py`, the tests in
-`tests/`, the CI workflow, `requirements.txt`, `pyproject.toml` and first drafts of `README.md`
-and this file. The three functions in `shoplearn/learners.py` are my functions from Lab 07. I
+I used Claude (Anthropic) in a chat for this lab. It explained the assignment to me and
+wrote the code: `shoplearn/training.py`, `checkpoint.py` and `cli.py`, the tests in
+`tests/`, the CI workflow, `requirements.txt`, `pyproject.toml`. 
+The three functions in `shoplearn/learners.py` are my functions from Lab 07. I
 uploaded the files to my repository step by step, checked that the tests and the train → resume → evaluate
 smoke run pass in GitHub Actions, and read the code so that I can explain how the checkpoint and
 the resume work.
