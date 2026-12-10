@@ -1,0 +1,10 @@
+[project]
+name = "shoplearn"
+version = "1.0.0"
+description = "Lab 08: the Lab 07 Q-learner as a program that can stop and continue"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
